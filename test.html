@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Static API Tester</title>
+  <script defer src="script.js"></script>
+  <style>
+    body { font-family: sans-serif; padding: 20px; }
+    textarea, input { width: 100%; margin-bottom: 10px; font-family: monospace; }
+    pre { background: #f4f4f4; padding: 10px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h2>Static API Simulation</h2>
+  <p>Paste your POST body (JSON):</p>
+
+  <textarea id="input" rows="8">
+{
+  "encrypted": "https://example.com",
+  "key": "demo-key",
+  "regexes": ["<title>(.*?)</title>"]
+}
+  </textarea>
+  <button id="run">Run</button>
+
+  <h3>Result:</h3>
+  <pre id="output"></pre>
+</body>
+</html>
